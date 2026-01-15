@@ -1,0 +1,64 @@
+# ==============================
+# LastServerAndLobby - Config
+# ==============================
+
+# The server players will be sent to with /lobby
+lobby-server: "lobby"
+
+# Servers that should NOT update /last
+# If the player joins one of these servers, it won't be saved as "last server"
+blacklist:
+  - "auth"
+  - "lobby"
+
+# Commands that will act like /lobby
+lobby-commands:
+  - "hub"
+  - "exit"
+  - "salir"
+
+# Commands that will act like /last
+last-server-commands:
+  - "return"
+  - "volver"
+
+# ==============================
+# Data saving (data.yml)
+# ==============================
+save-data: true
+clear-on-start: false
+
+# Modes: TIME, MOVES, BOTH
+data-save:
+  mode: "BOTH"
+  time-seconds: 60
+  moves-threshold: 10
+
+# Auto-clear memory every X minutes (0 = disabled)
+auto-clear-minutes: 0
+
+# ==============================
+# Movement logs (logs/)
+# ==============================
+movement-logs:
+  enabled: true
+
+  # Write movement logs to disk file logs/movement-xxx.log
+  write-to-disk: true
+
+  # Print movement logs to console (disable to avoid console spam)
+  write-to-console: true
+
+  # Modes: TIME, MOVES, BOTH
+  mode: "BOTH"
+  time-seconds: 30
+  moves-threshold: 10
+
+# ==============================
+# Messages
+# ==============================
+messages:
+  lobby-sent: "§aYou have been sent to the lobby."
+  last-sent: "§aConnecting you to your last server..."
+  last-not-found: "§cNo last server found."
+  target-offline: "§cCould not connect to your last server (offline or blocked)."

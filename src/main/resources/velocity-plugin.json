@@ -1,0 +1,11 @@
+{
+  "id": "lastserverandlobby",
+  "name": "LastServerAndLobby",
+  "version": "1.5",
+  "description": "Adds /lobby and /last commands with smart last-server tracking and movement logging.",
+  "authors": ["Micky"],
+  "main": "es.miserver.lastserverandlobby.LastServerAndLobbyPlugin",
+  "dependencies": [],
+  "website": "https://github.com/YourUser/LastServerAndLobby"
+}
+

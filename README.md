@@ -1,7 +1,6 @@
 # 🧭 LastServer & Lobby
 
 <!-- PLACEHOLDER PARA TU BANNER -->
-![Banner](https://via.placeholder.com/1200x300/101010/3498db?text=LastServer+%26+Lobby+for+Velocity)
 
 <div align="center">
 
@@ -14,7 +13,6 @@
 <br>
 Seamlessly manage player movement between Backend servers, Lobbies, and their last known position.
 
-[Report Bug] • [Request Feature] • [Discord Support]
 
 </div>
 
